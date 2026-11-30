@@ -13,17 +13,15 @@ A small Java + JDBC project that shows how database access control works in Mari
 ## Permission matrix
 
 ```
-Aktion            anna_kunde            eva_kassier           tom_admin             
+Aktion            anna_kunde            eva_kassier           tom_admin
 ------------------------------------------------------------------------------------
-SELECT View       erlaubt               erlaubt               erlaubt               
-SELECT Tabelle    verweigert (1142)     erlaubt               erlaubt               
-UPDATE saldo      verweigert (1142)     verweigert (1142)     erlaubt               
-INSERT            verweigert (1142)     verweigert (1142)     erlaubt               
-DELETE            verweigert (1142)     verweigert (1142)     erlaubt               
-CALL ueberweisen  verweigert (1370)     erlaubt               erlaubt               
-CREATE TABLE      verweigert (1142)     verweigert (1142)     erlaubt               
-
-Process finished with exit code 0
+SELECT View       erlaubt               erlaubt               erlaubt
+SELECT Tabelle    verweigert (1142)     erlaubt               erlaubt
+UPDATE saldo      verweigert (1142)     verweigert (1142)     erlaubt
+INSERT            verweigert (1142)     verweigert (1142)     erlaubt
+DELETE            verweigert (1142)     verweigert (1142)     erlaubt
+CALL ueberweisen  verweigert (1370)     erlaubt               erlaubt
+CREATE TABLE      verweigert (1142)     verweigert (1142)     erlaubt
 ```
 
 ## What it demonstrates
